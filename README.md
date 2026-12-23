@@ -1,5 +1,7 @@
 # 系統狀態（GNOME 版）
 
+> **已經搬到 [desk-widgets](https://github.com/yfl25565/desk-widgets/tree/main/gnome/system)**，和其他組件、其他桌面的版本放在一起。這個 repo 不再更新。
+
 在 GNOME 桌面上顯示 CPU、記憶體、溫度、網速、電量和磁碟。這是 [Cinnamon 版](https://github.com/yfl25565/desk-system-desklet) 的 GNOME Shell 擴充功能版本，內容和操作都一樣。
 
 ## 功能
